@@ -1,0 +1,38 @@
+:root {
+  --color-black: #0f0f11;
+  --color-yellow: #ffc102;
+  --color-white: #ffffff;
+  --color-gray: #f5f5f5;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--color-black);
+  color: var(--color-white);
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Coolvetica', sans-serif;
+  color: var(--color-yellow);
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+button {
+  background: var(--color-yellow);
+  border: none;
+  padding: 15px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+button:hover {
+  background: var(--color-white);
+  color: var(--color-black);
+}
